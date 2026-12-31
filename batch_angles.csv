@@ -1,0 +1,11 @@
+name,theta,phi,roll,gaze_x,gaze_y
+front,0,0,0,0,0
+turn15,15,0,0,0,0
+turn30,30,0,0,0,0
+turn45,45,0,0,0,0
+pitch_down15,0,15,0,0,0
+pitch_up15,0,-15,0,0,0
+roll_cw10,0,0,10,0,0
+roll_ccw10,0,0,-10,0,0
+compound,35,12,-8,0,0
+compound_gaze,35,12,-8,0.25,-0.12
